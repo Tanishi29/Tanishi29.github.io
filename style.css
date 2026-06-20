@@ -309,6 +309,8 @@ section {
 
 .exp-card {
   background: var(--white);
+  max-height: 480px;
+  overflow-y: auto;
   border-radius: 18px;
   padding: 1.6rem;
   border: 2px solid #eeddf8;
@@ -316,6 +318,20 @@ section {
   transition: transform 0.3s, box-shadow 0.3s;
   box-shadow: 3px 5px 18px rgba(180,140,210,0.1);
 }
+
+.exp-card ol,
+  .exp-card ul{
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+  }
+  
+.exp-card li {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: 0.3rem;
+  }
+
 .exp-card:hover {
   transform: rotate(0deg) translateY(-5px);
   box-shadow: 6px 10px 28px rgba(180,140,210,0.2);
@@ -467,4 +483,9 @@ footer {
   .hero-text h1 { font-size: 2.4rem; }
   .hero-links { justify-content: center; }
   section { padding: 3rem 1.5rem; }
+}
+
+li {
+  color : rgb(156, 46, 156);
+  font-size : 16 px;
 }
