@@ -280,9 +280,27 @@ section {
 
 .pin { position: absolute; top: -14px; left: 24px; font-size: 1.4rem; }
 
-.about-card p { margin-bottom: 1rem; }
 
-.about-tags {
+/* ── LANGUAGE TAGS ─────────────────────────────────── */
+.language-section { background: transparent; }
+
+.language-card {
+  background: var(--white);
+  border: 2px dashed #e0c8f0;
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  position: relative;
+  box-shadow: 4px 6px 20px rgba(200,160,232,0.12);
+  line-height: 1.85;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+.pin { position: absolute; top: -14px; left: 24px; font-size: 1.4rem; }
+
+
+.language-card p { margin-bottom: 1rem; }
+
+.language-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -324,7 +342,7 @@ section {
     padding-left: 1.2rem;
     margin-top: 0.5rem;
   }
-  
+
 .exp-card li {
     font-size: 0.85rem;
     color: var(--text-light);
