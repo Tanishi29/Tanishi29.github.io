@@ -335,6 +335,7 @@ section {
   transform: rotate(var(--rotate, 0deg));
   transition: transform 0.3s, box-shadow 0.3s;
   box-shadow: 3px 5px 18px rgba(180,140,210,0.1);
+  font-family: 'Georgia', serif;
 }
 
 .exp-card ol,
@@ -383,6 +384,15 @@ section {
   box-sizing: border-box;
   font-family: 'Georgia', serif;
 }
+
+.course-link {
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  color: #a07cc0;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: color 0.2s;
+}
 .exp-card h3 {
   font-family: 'Georgia', serif;
   font-size: 1.3rem;
@@ -394,6 +404,13 @@ section {
   color: var(--text-light);
   margin-bottom: 0.7rem;
   font-weight: 600;
+}
+
+.exp-card p {
+  font-family: 'Georgia', serif;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.6; 
 }
 
 
