@@ -413,6 +413,23 @@ section {
   line-height: 1.6; 
 }
 
+/* ── EDUCATION CARDS ───────────────────────────────── */
+.education-section { background: transparent; }
+
+.education-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 1.6rem;
+  border: 2px solid #eeddf8;
+}
+
+.education-card p {
+  font-family: 'Georgia', serif;
+  font-size: 0.92rem;
+  color: var(--text-light);
+  line-height: 1.6; 
+}
+
 
 /* ── PROJECT CARDS ─────────────────────────────────── */
 .projects-section { background: transparent; }
