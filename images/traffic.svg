@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#cfe0d6" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#eaf3ed"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+
+  <g stroke="#14261f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 222 H620"/>
+    <path d="M540 262 H620"/>
+    <path d="M540 375 H620"/>
+    <path d="M540 495 H626"/>
+    <path d="M540 535 H626"/>
+    <path d="M702 242 H820"/>
+    <path d="M720 375 H880 V470"/>
+    <path d="M734 515 H1060 V680 H420 V440 H390"/>
+    <path d="M990 242 H1110"/>
+
+    <path d="M620 200 H660 A42 42 0 0 1 660 284 H620 Z" fill="#ffffff"/>
+    <polygon points="620,340 700,375 620,410" fill="#ffffff"/>
+    <circle cx="710" cy="375" r="9" fill="#ffffff"/>
+    <path d="M620 470 Q680 470 730 515 Q680 560 620 560 Q646 515 620 470 Z" fill="#ffffff"/>
+  </g>
+
+  <g fill="#14261f">
+    <circle cx="540" cy="222" r="7"/>
+    <circle cx="540" cy="262" r="7"/>
+    <circle cx="540" cy="375" r="7"/>
+    <circle cx="540" cy="495" r="7"/>
+    <circle cx="540" cy="535" r="7"/>
+    <circle cx="880" cy="470" r="7"/>
+    <circle cx="1110" cy="242" r="7"/>
+  </g>
+
+  <rect x="820" y="196" width="170" height="124" rx="18" fill="#ffffff" stroke="#14261f" stroke-width="4"/>
+  <path d="M820 282 L846 296 L820 310 Z" fill="#14261f"/>
+  <text x="842" y="238" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" fill="#14261f">D</text>
+  <text x="948" y="238" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" fill="#14261f">Q</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#14261f">
+    <text x="470" y="212">1</text>
+    <text x="470" y="305">0</text>
+    <text x="470" y="365">1</text>
+    <text x="470" y="485">1</text>
+    <text x="470" y="575">0</text>
+  </g>
+
+  <rect x="170" y="140" width="220" height="590" rx="72" fill="#14261f"/>
+  <circle cx="280" cy="265" r="64" fill="#ff5a4f"/>
+  <circle cx="260" cy="245" r="20" fill="#ffffff" opacity="0.28"/>
+  <circle cx="280" cy="435" r="64" fill="#ffc53d"/>
+  <circle cx="260" cy="415" r="20" fill="#ffffff" opacity="0.3"/>
+  <circle cx="280" cy="605" r="64" fill="#35c98a"/>
+  <circle cx="260" cy="585" r="20" fill="#ffffff" opacity="0.3"/>
+  <rect x="262" y="730" width="36" height="120" fill="#14261f"/>
+  <rect x="196" y="846" width="168" height="20" rx="10" fill="#14261f"/>
+</svg>
